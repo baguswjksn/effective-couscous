@@ -1,0 +1,26 @@
+# Telegram
+BOT_TOKEN="1111111:222222222222"
+# userid space separated
+TELEGRAM_USERS=("11111111")
+
+# General
+EDITOR="/usr/bin/vi"
+
+# CPU
+CPU_MAJOR=85
+CPU_CRITICAL=90
+
+# Memory
+MEM_MAJOR=85
+MEM_CRITICAL=90
+
+# Disk thresholds per mount
+# Format: MOUNT:MAJOR:CRITICAL:LABEL
+DISK_RULES=(
+  "/:85:85:critical"
+  "/var:70:85:critical"
+  "/home:70:85:major"
+)
+
+# Top process count
+TOP_N=3
