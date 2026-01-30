@@ -21,11 +21,12 @@ Ideal for VPS, containers, and minimal setups needing simple, agent-free monitor
 ```bash
 git clone https://github.com/baguswjksn/effective-couscous.git && cd effective-couscous && rm README.md demo.png && mv conf.example .conf && chmod +x script.sh
 ```
+## 🔥 How to use
 to show config simply 
 ```shell
-./script.sh -l
-```
-and for editing the config 
-```shell
-./script.sh -e
+./script.sh          # uses MODE from config
+./script.sh --debug  # force debug mode
+./script.sh --prod   # force prod mode
+./script.sh -l       # show config
+./script.sh -e       # edit config
 ```

@@ -1,23 +1,26 @@
+# Mode prod = silent, sends telegram
+# Mode debug = verbose, no telegram
+MODE="prod"
+
 # Telegram
-BOT_TOKEN="1111111:222222222222"
-# userid space separated
-TELEGRAM_USERS=("11111111")
+BOT_TOKEN=""
+TELEGRAM_USERS=("")
 
 # General
 EDITOR="/usr/bin/vi"
 
-# CPU
+# CPU thresholds
 CPU_MAJOR=85
 CPU_CRITICAL=90
 
-# Memory
+# Memory thresholds
 MEM_MAJOR=85
-MEM_CRITICAL=90
+MEM_CRITICAL=95
 
-# Disk thresholds per mount
+# Disk thresholds
 # Format: MOUNT:MAJOR:CRITICAL:LABEL
 DISK_RULES=(
-  "/:85:85:critical"
+  "/:85:90:critical"
   "/var:70:85:critical"
   "/home:70:85:major"
 )
